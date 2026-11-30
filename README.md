@@ -1,7 +1,3 @@
-# Teste de QA — colmeIA
-
-Este projeto foi desenvolvido como parte do processo seletivo para a vaga de **Analista de Teste** na colmeIA, uma oportunidade que despertou bastante interesse, tanto pelo desafio técnico proposto quanto pela possibilidade de integrar um time que valoriza análise criteriosa e qualidade de produto.
-
 ## 🎯 Objetivo
 
 Este projeto tem como objetivo explorar o sistema disponibilizado pela colmeIA, identificar comportamentos inesperados (bugs, inconsistências de UX e falhas de validação) e documentá-los de forma clara, seguindo o padrão **cenário → passos de reprodução → resultado observado**, conforme solicitado no teste técnico, cada caso de teste conta com uma **evidência por vídeo**.
