@@ -1,61 +1,65 @@
+# Cypress + BDD: Testes Exploratórios e Automação E2E
+
+Projeto de portfólio de QA: testes exploratórios manuais documentados em BDD e automação E2E com Cypress sobre uma aplicação web de gestão de formulários e bancos de dados.
+
 ## 🎯 Objetivo
 
-Este projeto tem como objetivo explorar o sistema disponibilizado pela colmeIA, identificar comportamentos inesperados (bugs, inconsistências de UX e falhas de validação) e documentá-los de forma clara, seguindo o padrão **cenário → passos de reprodução → resultado observado**, conforme solicitado no teste técnico, cada caso de teste conta com uma **evidência por vídeo**.
+Explorar a aplicação, identificar comportamentos inesperados (bugs, inconsistências de UX e falhas de validação) e documentá-los de forma clara, no padrão **cenário, passos de reprodução e resultado observado**. Cada caso de teste tem uma **evidência em vídeo**.
 
-Além da documentação manual, parte dos fluxos críticos foi automatizada com **Cypress**, como forma de demonstrar também competência técnica em **automação de testes**.
-
+Além da documentação manual, os fluxos mais críticos foram automatizados com **Cypress**, para demonstrar também a parte técnica de automação de testes.
 
 ## 🧪 Onde encontrar os casos de teste
 
-Todos os casos de teste estão documentados na pasta [`docs/`](./docs), organizados **um arquivo por funcionalidade testada**:
+Os casos estão na pasta [`docs/`](./docs), com **um arquivo por funcionalidade**:
 
 | Arquivo | Funcionalidade |
 |---|---|
 | [`docs/login.md`](./docs/login.md) | Tela de Login |
 | [`docs/dashboard.md`](./docs/dashboard.md) | Tela inicial (pós-login) |
-| [`docs/bancosdedados.md`](./docs/bancosdedados.md) | Módulo "Bancos de Dados" |
-| [`docs/colmeiaforms.md`](./docs/colmeiaforms.md) | Módulo "Colmeia Forms" |
+| [`docs/bancosdedados.md`](./docs/bancosdedados.md) | Módulo de Bancos de Dados |
+| [`docs/formularios.md`](./docs/formularios.md) | Módulo de Formulários |
 
+Cada caso segue o formato **BDD** (Given/When/Then) e contém:
 
-Cada caso de teste segue o formato **BDD** (Given/When/Then), contendo:
-
-- **Cenário** (Dado/Quando/Então) — o comportamento esperado
-- **Resultado observado** — o que de fato aconteceu ao testar e o impacto ao usuário final
-- **Evidência** — print ou vídeo demonstrando o comportamento
-
-Cada caso de teste é sinalizado com um emoji, indicando rapidamente o status do comportamento observado:
+- **Cenário** (Dado/Quando/Então): o comportamento esperado
+- **Resultado observado**: o que aconteceu e o impacto para o usuário
+- **Evidência**: vídeo da reprodução
 
 | Emoji | Significado |
 |---|---|
-| ✅ | **Funcionando como esperado** — o comportamento observado condiz com o esperado |
-| ❌ | **Não está funcionando como esperado** — comportamento inesperado, bug ou falha identificada |
-| ⚠️ | **Funciona parcialmente / proposta de melhoria** — não é um erro crítico, mas há espaço para ajuste ou o comportamento é parcialmente correto |
+| ✅ | Funciona como esperado |
+| ❌ | Não funciona como esperado (bug ou falha) |
+| ⚠️ | Funciona parcialmente ou é uma proposta de melhoria |
 
 ## 🎥 Sobre as evidências
 
-Todos os casos de teste inclui um **link de vídeo** demonstrando a reprodução do cenário na prática, permitindo validar exatamente o passo a passo e o resultado obtido, sem depender apenas da descrição textual.
+Todos os casos incluem um link de vídeo com a reprodução do cenário, para validar o passo a passo sem depender só da descrição.
 
 ## ⚙️ Automação (Cypress)
 
-Como complemento à documentação manual, os fluxos mais críticos foram automatizados utilizando **Cypress**.
+Os fluxos críticos foram automatizados com Cypress (JavaScript), com um comando customizado `cy.login()` para reaproveitar a autenticação.
 
 ### Pré-requisitos
 
-- [Node.js](https://nodejs.org/) instalado (versão 18 ou superior recomendada)
+- [Node.js](https://nodejs.org/) 18 ou superior
 
-### Como rodar os testes
+### Como rodar
 
 ```bash
-# Clone o repositório
-git clone https://github.com/victorbrga/teste-colmeIA.git
-cd teste-colmeIA
-
-# Instale as dependências
+git clone https://github.com/victorbrga/NOVO-NOME.git
+cd NOVO-NOME
 npm install
 
-# Abra o Cypress em modo interativo
+# Defina a URL da aplicação testada
+export CYPRESS_BASE_URL="https://url-da-aplicacao"
+
+# Modo interativo
 npm run cy:open
 
-# Ou rode os testes via terminal (headless)
+# Ou via terminal (headless)
 npm run cy:run
 ```
+
+## 🛠️ Tecnologias
+
+Cypress, JavaScript, BDD (Given/When/Then), Git e GitHub.
