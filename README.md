@@ -17,7 +17,7 @@ Os casos estão na pasta [`docs/`](./docs), com **um arquivo por funcionalidade*
 | [`docs/login.md`](./docs/login.md) | Tela de Login |
 | [`docs/dashboard.md`](./docs/dashboard.md) | Tela inicial (pós-login) |
 | [`docs/bancosdedados.md`](./docs/bancosdedados.md) | Módulo de Bancos de Dados |
-| [`docs/formularios.md`](./docs/forms.md) | Módulo de Formulários |
+| [`docs/forms.md`](./docs/forms.md) | Módulo de Formulários |
 
 Cada caso segue o formato **BDD** (Given/When/Then) e contém:
 
